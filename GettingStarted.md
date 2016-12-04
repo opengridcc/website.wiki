@@ -1,7 +1,7 @@
 ## Installation for running website locally
-* Install OpenGrid, follow all the steps, except "Forget installation, use docker": <https://github.com/opengridcc/opengrid/wiki/GettingStarted>
+* Download the source code: <https://github.com/opengridcc/opengrid/wiki/GettingStarted#getting-the-source-code>
 * Use the requirements.txt from the website to install the dependencies: <https://github.com/opengridcc/opengrid/wiki/GettingStarted#installing-dependencies>
-* Setting up opengrid.cfg and obtaining data: https://github.com/opengridcc/opengrid/wiki/GettingStarted#obtaining-the-data
+* Setting up opengrid.cfg and obtaining data: <https://github.com/opengridcc/opengrid/wiki/GettingStarted#obtaining-the-data>
 * Open a new terminal, cd to your local copy of the website and run the local server with:
 ```
 python website.py
